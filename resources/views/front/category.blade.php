@@ -71,5 +71,5 @@
         </section>
     </div>
 </body>
+@endsection
 
-</html>

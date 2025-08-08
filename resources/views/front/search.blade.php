@@ -1,11 +1,8 @@
-<!doctype html>
-<html>
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <link href="{{ asset('output.css') }}" rel="stylesheet">
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-    </head>
+@extends('layouts.app')
+
+@section('title','Halaman Search')
+
+@section('contect')
     <body>
         <div class="relative flex flex-col w-full max-w-[640px] min-h-screen gap-5 mx-auto bg-[#F5F5F0]">
             <div id="top-bar" class="flex justify-between items-center px-4 mt-[60px]">
@@ -56,4 +53,4 @@
             </section>
         </div>
     </body>
-</html>
+@endsection

@@ -114,4 +114,4 @@
 
         <script src="{{asset('js/accordion.js')}}"></script>
     </body>
-</html>
+@endsection

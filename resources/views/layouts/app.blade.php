@@ -7,10 +7,9 @@
     <link href="{{ asset('output.css') }}" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet" />
-        <title>@yield('title')</title>
+        <title>@yield('title',)</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 </head>
-
 <body>
     @yield('contect')
     </body>
